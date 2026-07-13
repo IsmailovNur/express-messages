@@ -9,7 +9,7 @@ app.use(express.json());
 app.use("/messages", messagesRouter);
 
 app.listen(port, () => {
-  console.log(`App listening on port ${port}`);
+  console.log(`Server listening on port ${port}`);
 });
 
 
